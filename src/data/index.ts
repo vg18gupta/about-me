@@ -104,5 +104,16 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Web Workers'],
     url: 'https://code-deck-mauve.vercel.app/',
     github: 'https://github.com/vg18gupta/code-deck',
+    blog: 'https://medium.com/@vg.vishal.gupta.10/building-codedeck-how-i-built-a-javascript-playground-with-a-custom-runtime-and-web-workers-23cb0583c612'
+  },
+  {
+    id: 'tab-sync-canvas',
+    name: 'One Canvas, Many Tabs',
+    description:
+      'A shared drawing canvas that stays in real-time sync across browser tabs with zero backend.',
+    stack: ['React', 'TypeScript', 'react-canvas-draw', 'React Router'],
+    url: 'https://tab-sync-canvas-sigma.vercel.app/',
+    github: 'https://github.com/vg18gupta/tab-sync-canvas',
+    blog: 'https://medium.com/@vg.vishal.gupta.10/one-canvas-many-tabs-real-time-sync-with-zero-backend-d7f9c95b7dcc',
   },
 ];

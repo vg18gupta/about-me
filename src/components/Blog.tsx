@@ -9,7 +9,9 @@ export default function Blog() {
           Writing
         </h2>
         <a
-          href="#"
+          href="https://medium.com/@vg.vishal.gupta.10"
+          target="_blank"
+          rel="noopener noreferrer"
           className="font-mono text-xs text-txt-3 hover:text-green flex items-center gap-1.5 transition-colors duration-150"
         >
           All posts <span>→</span>

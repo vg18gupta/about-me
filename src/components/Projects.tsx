@@ -57,6 +57,16 @@ export default function Projects() {
                       GitHub
                     </a>
                   )}
+                  {project.blog && (
+                    <a
+                      href={project.blog}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-[10px] px-2 py-0.5 rounded bg-bg-3 text-txt-2 border border-border hover:bg-bg-2 transition-colors"
+                    >
+                      Blog
+                    </a>
+                  )}
                 </div>
               </div>
 
