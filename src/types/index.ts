@@ -14,6 +14,7 @@ export interface Project {
   stack: string[];
   url?: string;
   github?: string;
+  blog?: string;
 }
 
 export interface NavLink {
